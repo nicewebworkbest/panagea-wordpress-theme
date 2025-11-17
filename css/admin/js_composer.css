@@ -1,0 +1,5 @@
+.vc_el-container .panagea-js-composer:not([data-is-container=true]), .wpb_element_title .panagea-js-composer, .vc_element-icon.panagea-js-composer {
+    background-image: url(../../img/js-composer.png) !important;
+    background-position: center center;
+    background-size: 100% auto;
+}

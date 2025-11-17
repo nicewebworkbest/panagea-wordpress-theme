@@ -1,0 +1,8 @@
+<wpml-config>
+  <custom-types>
+    <custom-type translate="1">hotel</custom-type>
+    <custom-type translate="1">room_type</custom-type>
+    <custom-type translate="1">tour</custom-type>
+    <custom-type translate="1">restaurant</custom-type>
+  </custom-types>
+</wpml-config>

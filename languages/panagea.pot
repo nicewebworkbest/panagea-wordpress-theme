@@ -1,0 +1,3151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-04-17 16:53+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: 404.php:14
+msgid "404"
+msgstr ""
+
+#: 404.php:15
+msgid "We're sorry, but the page you were looking for doesn't exist."
+msgstr ""
+
+#: 404.php:18
+msgid "What are you looking for?"
+msgstr ""
+
+#: 404.php:19 searchform.php:5
+#: templates/hotel/hotel-list-with-no-sidebar.php:58
+#: templates/hotel/hotel-list-with-sidebar.php:111
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:58
+#: templates/restaurant/restaurant-list-with-sidebar.php:101
+#: templates/tour/tour-list-with-no-sidebar.php:58
+#: templates/tour/tour-list-with-sidebar.php:101
+msgid "Search"
+msgstr ""
+
+#: archive-hotel.php:117 archive-restaurant.php:115 archive-tour.php:115
+#: templates/hotel/hotel-list-with-sidebar.php:142
+#: templates/hotel/hotel-list-with-sidebar.php:151
+#: templates/hotel/hotel-list-with-sidebar.php:209
+#: templates/hotel/hotel-list-with-sidebar.php:217
+#: templates/hotel/hotel-list-with-sidebar.php:274
+#: templates/hotel/hotel-list-with-sidebar.php:283
+#: templates/hotel/hotel-list-with-sidebar.php:375
+#: templates/hotel/hotel-list-with-sidebar.php:384
+#: templates/restaurant/restaurant-list-with-sidebar.php:131
+#: templates/restaurant/restaurant-list-with-sidebar.php:140
+#: templates/restaurant/restaurant-list-with-sidebar.php:197
+#: templates/restaurant/restaurant-list-with-sidebar.php:205
+#: templates/restaurant/restaurant-list-with-sidebar.php:262
+#: templates/restaurant/restaurant-list-with-sidebar.php:271
+#: templates/tour/tour-list-with-sidebar.php:131
+#: templates/tour/tour-list-with-sidebar.php:140
+#: templates/tour/tour-list-with-sidebar.php:197
+#: templates/tour/tour-list-with-sidebar.php:205
+#: templates/tour/tour-list-with-sidebar.php:262
+#: templates/tour/tour-list-with-sidebar.php:271
+msgid "All"
+msgstr ""
+
+#: archive-hotel.php:119 archive-restaurant.php:117 archive-tour.php:117
+msgid "Popular"
+msgstr ""
+
+#: archive-hotel.php:121 archive-restaurant.php:119 archive-tour.php:119
+msgid "Featured"
+msgstr ""
+
+#: archive-hotel.php:127 archive-restaurant.php:125 archive-tour.php:125
+msgid "Grid View"
+msgstr ""
+
+#: archive-hotel.php:128 archive-restaurant.php:126 archive-tour.php:126
+msgid "List View"
+msgstr ""
+
+#: archive-hotel.php:133 archive-restaurant.php:131 archive-tour.php:131
+msgid "Hide map"
+msgstr ""
+
+#: archive-hotel.php:133 archive-restaurant.php:131 archive-tour.php:131
+msgid "View on map"
+msgstr ""
+
+#: archive.php:58 search.php:68
+msgid "Nothing Found"
+msgstr ""
+
+#: archive.php:65 index.php:65 search.php:61
+msgid "Prev"
+msgstr ""
+
+#: archive.php:66 index.php:66 search.php:62
+#: templates/hotel/hotel-list-with-no-sidebar.php:127
+#: templates/hotel/hotel-list-with-sidebar.php:482
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:127
+#: templates/restaurant/restaurant-list-with-sidebar.php:369
+#: templates/tour/tour-list-with-no-sidebar.php:127
+#: templates/tour/tour-list-with-sidebar.php:369
+msgid "Next"
+msgstr ""
+
+#: comments.php:17 single.php:79
+msgid "Comments"
+msgstr ""
+
+#: comments.php:30
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:44
+msgid "Comment"
+msgstr ""
+
+#: comments.php:45
+msgid "Leave a Comment"
+msgstr ""
+
+#: comments.php:46
+msgid "Your email address will not be published. All fields are required."
+msgstr ""
+
+#: comments.php:50 inc/js_composer/functions.php:73
+#: inc/js_composer/functions.php:139 inc/js_composer/functions.php:269
+#: inc/js_composer/functions.php:399
+msgid "Name"
+msgstr ""
+
+#: comments.php:51 templates/template-login.php:103
+#: templates/template-login.php:104
+msgid "Email"
+msgstr ""
+
+#: footer.php:55 header.php:66 templates/template-login.php:113
+msgid "Sign In"
+msgstr ""
+
+#: footer.php:78 footer.php:79 templates/template-login.php:97
+#: templates/template-login.php:98 templates/template-login.php:166
+#: templates/template-login.php:167
+msgid "Username"
+msgstr ""
+
+#: footer.php:84 footer.php:85 inc/functions/template-functions.php:1337
+#: templates/template-login.php:172 templates/template-login.php:173
+#: woocommerce/global/form-login.php:40
+msgid "Password"
+msgstr ""
+
+#: footer.php:91 templates/template-login.php:179
+#: woocommerce/global/form-login.php:53
+msgid "Remember me"
+msgstr ""
+
+#: footer.php:97 templates/template-login.php:185
+msgid "Forgot password?"
+msgstr ""
+
+#: footer.php:101
+msgid "Log In"
+msgstr ""
+
+#: footer.php:105
+msgid "Don't have an account?"
+msgstr ""
+
+#: footer.php:105 templates/template-login.php:195
+msgid "Sign up!"
+msgstr ""
+
+#: header.php:41 header.php:42 templates/template-login.php:21
+msgid "Panagea"
+msgstr ""
+
+#: header.php:51
+msgid "Cart"
+msgstr ""
+
+#: header.php:61
+msgid "Sign Out"
+msgstr ""
+
+#: header.php:79
+msgid "Your wishlist"
+msgstr ""
+
+#: header.php:113 inc/functions/template-functions.php:994
+msgid "Home"
+msgstr ""
+
+#: header.php:114
+msgid "Configure"
+msgstr ""
+
+#: index.php:58
+msgid "No posts found"
+msgstr ""
+
+#: page.php:52 single-hotel.php:108 single-restaurant.php:109
+#: single-tour.php:105 templates/template-full-width.php:56
+#: templates/wishlist.php:54
+msgid "View photos"
+msgstr ""
+
+#: search.php:69
+msgid "Sorry, no posts matched your criteria. Please try another search."
+msgstr ""
+
+#: search.php:69
+msgid ""
+"You might want to consider some of our suggestions to get better results:"
+msgstr ""
+
+#: search.php:71
+msgid "Check your spelling."
+msgstr ""
+
+#: search.php:72
+msgid "Try a similar keyword."
+msgstr ""
+
+#: search.php:73
+msgid "Try using more than one keyword."
+msgstr ""
+
+#: search.php:74
+msgid "See frequently asked questions."
+msgstr ""
+
+#: search.php:75
+msgid "Contact the support center."
+msgstr ""
+
+#: searchform.php:3
+msgid "Search..."
+msgstr ""
+
+#: single-hotel.php:127 single-restaurant.php:128 single-tour.php:124
+msgid "Description"
+msgstr ""
+
+#: single-hotel.php:129 single-hotel.php:222 single-restaurant.php:130
+#: single-restaurant.php:172 single-tour.php:126 single-tour.php:171
+#: templates/hotel/loop-grid.php:89 templates/hotel/loop-list.php:91
+#: templates/restaurant/loop-grid.php:81 templates/restaurant/loop-list.php:84
+#: templates/review/review-list.php:20 templates/tour/loop-grid.php:78
+#: templates/tour/loop-list.php:80
+msgid "Reviews"
+msgstr ""
+
+#: single-hotel.php:131 single-restaurant.php:132 single-tour.php:128
+msgid "Booking"
+msgstr ""
+
+#: single-hotel.php:193 single-restaurant.php:143 single-tour.php:139
+msgid "Location"
+msgstr ""
+
+#: single-hotel.php:218 single-restaurant.php:29 single-restaurant.php:168
+#: single-tour.php:29 single-tour.php:164
+msgid "person"
+msgstr ""
+
+#: single-hotel.php:236 single-restaurant.php:186 single-tour.php:185
+msgid "Check now"
+msgstr ""
+
+#: single-hotel.php:262 single-restaurant.php:215 single-restaurant.php:225
+#: single-tour.php:214 single-tour.php:224
+msgid "When.."
+msgstr ""
+
+#: single-hotel.php:269 single-restaurant.php:245 single-tour.php:244
+msgid "Guests"
+msgstr ""
+
+#: single-hotel.php:272 single-restaurant.php:248 single-tour.php:247
+#: inc/frontend/hotel/functions.php:591
+msgid "Adults"
+msgstr ""
+
+#: single-hotel.php:276 single-tour.php:252
+#: inc/frontend/hotel/functions.php:591
+msgid "Kids"
+msgstr ""
+
+#: single-hotel.php:295 single-restaurant.php:254 single-tour.php:259
+msgid "Add Cart"
+msgstr ""
+
+#: single-hotel.php:296 single-restaurant.php:255 single-tour.php:260
+msgid "Check Price"
+msgstr ""
+
+#: single-hotel.php:301 single-restaurant.php:260 single-tour.php:265
+#, php-format
+msgid ""
+"Please enable WooCommerce Integration on <a href=\"%s\">Theme Options</a>/"
+"Woocommerce Integration"
+msgstr ""
+
+#: single-hotel.php:326 single-hotel.php:327 single-restaurant.php:285
+#: single-restaurant.php:286 single-tour.php:289 single-tour.php:290
+#: templates/hotel/loop-grid.php:62 templates/hotel/loop-grid.php:63
+#: templates/hotel/loop-list.php:73 templates/hotel/loop-list.php:74
+#: templates/restaurant/loop-grid.php:61 templates/restaurant/loop-grid.php:62
+#: templates/restaurant/loop-list.php:73 templates/restaurant/loop-list.php:74
+#: templates/tour/loop-grid.php:58 templates/tour/loop-grid.php:59
+#: templates/tour/loop-list.php:69 templates/tour/loop-list.php:70
+msgid "Add to wishlist"
+msgstr ""
+
+#: single-hotel.php:326 single-hotel.php:327 single-restaurant.php:285
+#: single-restaurant.php:286 single-tour.php:289 single-tour.php:290
+#: templates/hotel/loop-grid.php:62 templates/hotel/loop-grid.php:63
+#: templates/hotel/loop-list.php:73 templates/hotel/loop-list.php:74
+#: templates/restaurant/loop-grid.php:61 templates/restaurant/loop-grid.php:62
+#: templates/restaurant/loop-list.php:73 templates/restaurant/loop-list.php:74
+#: templates/tour/loop-grid.php:58 templates/tour/loop-grid.php:59
+#: templates/tour/loop-list.php:69 templates/tour/loop-list.php:70
+msgid "Remove from wishlist"
+msgstr ""
+
+#: single-hotel.php:333 single-restaurant.php:293 single-tour.php:297
+msgid "To save your wishlist please login."
+msgstr ""
+
+#: single-hotel.php:336 single-hotel.php:338 single-restaurant.php:296
+#: single-restaurant.php:298 single-tour.php:300 single-tour.php:302
+msgid "login"
+msgstr ""
+
+#: single-hotel.php:347 single-restaurant.php:308 single-tour.php:312
+msgid "Deposit amount is "
+msgstr ""
+
+#: single-restaurant.php:220
+msgid "Please set restaurant date in backend."
+msgstr ""
+
+#: single-tour.php:166
+msgid "child"
+msgstr ""
+
+#: single-tour.php:219
+msgid "Please set tour date in backend."
+msgstr ""
+
+#: single.php:79
+msgid "No Comments"
+msgstr ""
+
+#: single.php:79
+msgid "1 Comment"
+msgstr ""
+
+#: inc/frontend/main.php:25
+msgid "Please login to update your wishlist."
+msgstr ""
+
+#: inc/frontend/main.php:40
+msgid "This post has removed from your wishlist successfully."
+msgstr ""
+
+#: inc/frontend/main.php:43 inc/frontend/main.php:59
+msgid "Sorry, An error occurred while update wishlist."
+msgstr ""
+
+#: inc/frontend/main.php:56
+msgid "This post has added to your wishlist successfully."
+msgstr ""
+
+#: inc/frontend/main.php:63
+msgid "Already exists in your wishlist."
+msgstr ""
+
+#: inc/frontend/main.php:83 inc/frontend/hotel/ajax.php:14
+#: inc/frontend/hotel/ajax.php:63 inc/frontend/restaurant/ajax.php:14
+#: inc/frontend/restaurant/ajax.php:82 inc/frontend/tour/ajax.php:13
+#: inc/frontend/tour/ajax.php:82
+msgid "Sorry, your nonce did not verify."
+msgstr ""
+
+#: inc/frontend/main.php:101
+msgid "Please input review field."
+msgstr ""
+
+#: inc/frontend/main.php:116 inc/frontend/main.php:124
+msgid "Thank you! Your review has been submitted successfully."
+msgstr ""
+
+#: inc/frontend/main.php:119 inc/frontend/main.php:128
+msgid ""
+"Sorry, An error occurred while add review. Please try again after a while."
+msgstr ""
+
+#: inc/frontend/hotel/ajax.php:22 inc/frontend/hotel/ajax.php:71
+msgid "Please select date."
+msgstr ""
+
+#: inc/frontend/hotel/ajax.php:28 inc/frontend/hotel/ajax.php:77
+msgid "Please select room."
+msgstr ""
+
+#: inc/frontend/hotel/ajax.php:50
+msgid "Rooms:"
+msgstr ""
+
+#: inc/frontend/hotel/ajax.php:50
+msgid "Price:"
+msgstr ""
+
+#: inc/frontend/hotel/ajax.php:100
+msgid "Can not add hotel to Cart. Please try again later."
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:25
+msgid "Room Type Id is not matched."
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:38
+msgid "Wrong Check In date. Please check again."
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:44
+msgid "Wrong Booking Date. Please check again."
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:47
+msgid "You should book at least"
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:47
+msgid "days."
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:87
+#: inc/frontend/restaurant/functions.php:65
+#: inc/frontend/restaurant/functions.php:70
+#: inc/frontend/restaurant/functions.php:73
+#: inc/frontend/restaurant/functions.php:92 inc/frontend/tour/functions.php:65
+#: inc/frontend/tour/functions.php:70 inc/frontend/tour/functions.php:73
+#: inc/frontend/tour/functions.php:93
+msgid "Sold Out"
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:591
+msgid "Room Name"
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:591
+msgid "Rooms"
+msgstr ""
+
+#: inc/frontend/hotel/functions.php:591
+msgid "Total Price"
+msgstr ""
+
+#: inc/frontend/restaurant/ajax.php:22 inc/frontend/restaurant/ajax.php:90
+#: inc/frontend/tour/ajax.php:21 inc/frontend/tour/ajax.php:90
+msgid "Some validation error is occurred."
+msgstr ""
+
+#: inc/frontend/restaurant/ajax.php:45
+msgid "Can not add Restaurant to Cart. Please try again later."
+msgstr ""
+
+#: inc/frontend/restaurant/ajax.php:113 inc/frontend/tour/ajax.php:114
+msgid "Total price: "
+msgstr ""
+
+#: inc/frontend/restaurant/functions.php:94 inc/frontend/tour/functions.php:95
+#, php-format
+msgid "Exceed Persons. Only %d persons available"
+msgstr ""
+
+#: inc/frontend/tour/ajax.php:45
+msgid "Can not add Tour to Cart. Please try again later."
+msgstr ""
+
+#: inc/functions/functions.php:133 inc/lib/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/functions/functions.php:134 inc/lib/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/functions/functions.php:135 inc/lib/class-tgm-plugin-activation.php:337
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: inc/functions/functions.php:136 inc/lib/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: inc/functions/functions.php:137 inc/lib/class-tgm-plugin-activation.php:343
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:138 inc/lib/class-tgm-plugin-activation.php:349
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:139
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"installed."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins installed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:140 inc/lib/class-tgm-plugin-activation.php:367
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:141 inc/lib/class-tgm-plugin-activation.php:373
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:142
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugin. Contact the administrator of this site for help on getting the "
+"plugin activated."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %s "
+"plugins. Contact the administrator of this site for help on getting the "
+"plugins activated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:143 inc/lib/class-tgm-plugin-activation.php:355
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:144
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %s plugin. "
+"Contact the administrator of this site for help on getting the plugin "
+"updated."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %s plugins. "
+"Contact the administrator of this site for help on getting the plugins "
+"updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:145 inc/lib/class-tgm-plugin-activation.php:378
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:146 inc/lib/class-tgm-plugin-activation.php:388
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/functions/functions.php:147 inc/lib/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/functions/functions.php:148 inc/lib/class-tgm-plugin-activation.php:394
+#: inc/lib/class-tgm-plugin-activation.php:3244
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/functions/functions.php:149
+#, php-format
+msgid "All plugins installed and activated successfully. %s"
+msgstr ""
+
+#: inc/functions/template-functions.php:77
+msgid "I accept"
+msgstr ""
+
+#: inc/functions/template-functions.php:78
+msgid "Privacy Policy"
+msgstr ""
+
+#: inc/functions/template-functions.php:84
+msgid "© 2018 Panagea"
+msgstr ""
+
+#: inc/functions/template-functions.php:818
+msgid "avatar"
+msgstr ""
+
+#: inc/functions/template-functions.php:844
+msgid "No Rating"
+msgstr ""
+
+#: inc/functions/template-functions.php:845
+msgid "Accursed"
+msgstr ""
+
+#: inc/functions/template-functions.php:846
+msgid "Bad"
+msgstr ""
+
+#: inc/functions/template-functions.php:847
+msgid "Poor"
+msgstr ""
+
+#: inc/functions/template-functions.php:848
+msgid "Subpar"
+msgstr ""
+
+#: inc/functions/template-functions.php:849
+msgid "Mediocre"
+msgstr ""
+
+#: inc/functions/template-functions.php:850
+msgid "Alright"
+msgstr ""
+
+#: inc/functions/template-functions.php:851
+msgid "Good"
+msgstr ""
+
+#: inc/functions/template-functions.php:852
+msgid "Great"
+msgstr ""
+
+#: inc/functions/template-functions.php:853
+msgid "Superb"
+msgstr ""
+
+#: inc/functions/template-functions.php:854
+msgid "Sterling"
+msgstr ""
+
+#: inc/functions/template-functions.php:867
+msgid "Blog Sidebar"
+msgstr ""
+
+#: inc/functions/template-functions.php:878
+msgid "Hotel Sidebar"
+msgstr ""
+
+#: inc/functions/template-functions.php:880
+msgid "This will be shown on the hotel detail page"
+msgstr ""
+
+#: inc/functions/template-functions.php:889
+msgid "Tour Sidebar"
+msgstr ""
+
+#: inc/functions/template-functions.php:891
+msgid "This will be shown on the tour detail page"
+msgstr ""
+
+#: inc/functions/template-functions.php:900
+msgid "Restaurant Sidebar"
+msgstr ""
+
+#: inc/functions/template-functions.php:902
+msgid "This will be shown on the restaurant detail page"
+msgstr ""
+
+#: inc/functions/template-functions.php:911
+msgid "Footer Widget 1"
+msgstr ""
+
+#: inc/functions/template-functions.php:922
+msgid "Footer Widget 2"
+msgstr ""
+
+#: inc/functions/template-functions.php:933
+msgid "Footer Widget 3"
+msgstr ""
+
+#: inc/functions/template-functions.php:944
+msgid "Footer Widget 4"
+msgstr ""
+
+#: inc/functions/template-functions.php:955
+msgid "Footer Widget 5"
+msgstr ""
+
+#: inc/functions/template-functions.php:966
+msgid "FAQ"
+msgstr ""
+
+#: inc/functions/template-functions.php:1033
+#: inc/functions/template-functions.php:1119
+msgid "Shop"
+msgstr ""
+
+#: inc/functions/template-functions.php:1065
+#: inc/functions/template-functions.php:1068
+#: inc/woocommerce/woocommerce.php:61
+msgid "Tours"
+msgstr ""
+
+#: inc/functions/template-functions.php:1068
+msgid "Restaurants"
+msgstr ""
+
+#: inc/functions/template-functions.php:1071
+#: inc/woocommerce/woocommerce.php:60
+msgid "Hotels"
+msgstr ""
+
+#: inc/functions/template-functions.php:1144
+msgid "404 - Page not Found"
+msgstr ""
+
+#: inc/functions/template-functions.php:1149
+msgid "Search Results"
+msgstr ""
+
+#: inc/functions/template-functions.php:1196
+msgid "By"
+msgstr ""
+
+#: inc/functions/template-functions.php:1317
+msgid "Registration Form"
+msgstr ""
+
+#: inc/functions/template-functions.php:1319
+msgid "Lost Password"
+msgstr ""
+
+#: inc/functions/template-functions.php:1321 templates/template-login.php:140
+#: woocommerce/global/form-login.php:50
+msgid "Login"
+msgstr ""
+
+#: inc/functions/template-functions.php:1336
+msgid ""
+"This content is password protected. To view it please enter your password "
+"below:"
+msgstr ""
+
+#: inc/functions/template-functions.php:1337
+msgid "Enter"
+msgstr ""
+
+#: inc/js_composer/functions.php:73 inc/js_composer/functions.php:106
+#: inc/js_composer/functions.php:139 inc/js_composer/functions.php:172
+#: inc/js_composer/functions.php:203 inc/js_composer/functions.php:233
+#: inc/js_composer/functions.php:269 inc/js_composer/functions.php:302
+#: inc/js_composer/functions.php:333 inc/js_composer/functions.php:363
+#: inc/js_composer/functions.php:399 inc/js_composer/functions.php:432
+#: inc/js_composer/functions.php:463 inc/js_composer/functions.php:493
+#: inc/js_composer/functions.php:527 inc/js_composer/functions.php:557
+#: inc/js_composer/functions.php:591 inc/js_composer/functions.php:621
+msgid "Id"
+msgstr ""
+
+#: inc/js_composer/functions.php:73 inc/js_composer/functions.php:98
+#: inc/js_composer/functions.php:139 inc/js_composer/functions.php:164
+#: inc/js_composer/functions.php:269 inc/js_composer/functions.php:294
+#: inc/js_composer/functions.php:399 inc/js_composer/functions.php:424
+msgid "Slug"
+msgstr ""
+
+#: inc/js_composer/functions.php:103 inc/js_composer/functions.php:169
+#: inc/js_composer/functions.php:203 inc/js_composer/functions.php:230
+#: inc/js_composer/functions.php:299 inc/js_composer/functions.php:333
+#: inc/js_composer/functions.php:360 inc/js_composer/functions.php:429
+#: inc/js_composer/functions.php:463 inc/js_composer/functions.php:490
+#: inc/js_composer/functions.php:527 inc/js_composer/functions.php:554
+#: inc/js_composer/functions.php:591 inc/js_composer/functions.php:618
+#: inc/lib/widgets/contact-widget.php:71
+#: inc/lib/widgets/currency-language-switcher-widget.php:104
+#: inc/lib/widgets/recent-posts-widget.php:115
+#: inc/lib/widgets/recent-posts-widget.php:137
+#: inc/lib/widgets/social-widget.php:45
+msgid "Title"
+msgstr ""
+
+#: inc/js_composer/js_composer.php:9
+msgid "Wrap as a Container"
+msgstr ""
+
+#: inc/js_composer/js_composer.php:12
+#: inc/lib/theme_options/panagea.config.php:258
+#: inc/lib/theme_options/panagea.config.php:890
+#: inc/lib/theme_options/panagea.config.php:1291
+#: inc/lib/theme_options/panagea.config.php:1666
+#: inc/lib/theme_options/panagea.config.php:2045
+msgid "Enable"
+msgstr ""
+
+#: inc/js_composer/js_composer.php:13
+#: inc/lib/theme_options/panagea.config.php:259
+#: inc/lib/theme_options/panagea.config.php:891
+#: inc/lib/theme_options/panagea.config.php:1292
+#: inc/lib/theme_options/panagea.config.php:1667
+#: inc/lib/theme_options/panagea.config.php:2046
+msgid "Disable"
+msgstr ""
+
+#: inc/js_composer/js_composer.php:16
+msgid "Container Option"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:339
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:361
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:383
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:393
+#: inc/lib/class-tgm-plugin-activation.php:912
+#: inc/lib/class-tgm-plugin-activation.php:2618
+#: inc/lib/class-tgm-plugin-activation.php:3665
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:395
+#: inc/lib/class-tgm-plugin-activation.php:3037
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:397
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:399
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:401
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:403
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:1019
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:1019
+#: inc/lib/class-tgm-plugin-activation.php:1022
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:1022
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:1206
+#: inc/lib/class-tgm-plugin-activation.php:3033
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2067
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2358
+msgid "Required"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2361
+msgid "Recommended"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2377
+msgid "WordPress Repository"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2380
+msgid "External Source"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2383
+msgid "Pre-Packaged"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2400
+msgid "Not Installed"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2404
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2406
+msgid "Active"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2412
+msgid "Required Update not Available"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2415
+msgid "Requires Update"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2418
+msgid "Update recommended"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2427
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2473
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2477
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2481
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2485
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2567
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2575
+msgid "Installed version:"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2583
+msgid "Minimum required version:"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2595
+msgid "Available version:"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2618
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2632
+msgid "Plugin"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2633
+msgid "Source"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2634
+#: inc/lib/widgets/social-widget.php:49
+msgid "Type"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2638
+msgid "Version"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2639
+msgid "Status"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2688
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2693
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2699
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2769
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2802
+msgid "Install"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2808
+msgid "Update"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2811
+msgid "Activate"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2842
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2844
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2885
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2887
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:2993
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3019
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3243
+msgid "Plugin activation failed."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3583
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3586
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3588
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3592
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3594
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3594
+#: inc/lib/class-tgm-plugin-activation.php:3602
+msgid "Show Details"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3594
+#: inc/lib/class-tgm-plugin-activation.php:3602
+msgid "Hide Details"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3595
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3597
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3600
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3602
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3603
+msgid "All installations have been completed."
+msgstr ""
+
+#: inc/lib/class-tgm-plugin-activation.php:3605
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:150 inc/lib/multiple_sidebars.php:151
+#: inc/lib/multiple_sidebars.php:180
+msgid "Sidebars"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:186
+msgid "Sidebar Name"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:187
+msgid "CSS class"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:188
+msgid "Remove"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:205
+msgid "Remove this sidebar"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:205
+msgid "remove"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:215
+msgid "No Sidebars defined"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:225
+msgid "Add New Sidebar"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:277
+#: inc/lib/theme_options/panagea.config.php:1014
+#: inc/lib/theme_options/panagea.config.php:1415
+#: inc/lib/theme_options/panagea.config.php:1790
+msgid "Sidebar"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:283
+msgid ""
+"Please select the sidebar you would like to display on this page. "
+"<strong>Note:</strong> You must first create the sidebar under Appearance > "
+"Sidebars."
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:294
+msgid "WP Default Sidebar"
+msgstr ""
+
+#: inc/lib/multiple_sidebars.php:312
+msgid "None"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:16
+msgid "Theme Options"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:17
+msgid "Panagea Theme Options"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:82
+msgid "Theme Information"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:83
+msgid ""
+"<p>If you have any question please check documentation <a href=\"https://c-"
+"themes.com/documentation/panagea/\">Documentation</a>. And that are beyond "
+"the scope of documentation, please feel free to contact us.</p>"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:93
+msgid "Basic Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:100
+msgid "Site Skin Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:101
+msgid "Select a Site Skin Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:108
+msgid "E-Mail Address"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:109
+msgid "Set email address"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:116
+msgid "Phone Number"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:117
+msgid "Set phone number"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:118
+msgid "Leave blank to hide phone number field"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:124
+msgid "Google Map API Key"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:125
+msgid "Input API key to show Google Maps"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:126
+msgid ""
+"If you don't have Map API key, you can get from <a href=\"https://developers."
+"google.com/maps/documentation/javascript/get-api-key#get-an-api-key\">Here</"
+"a>"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:133
+msgid "Default Marker Image in Google Map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:134
+msgid "Set image file for default marker in google map."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:140
+msgid "Modal Login/Sign Up"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:141
+msgid "Enable modal login and modal signup."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:147
+msgid "Page Preloader"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:148
+msgid "Enable Page Preloader"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:154
+msgid "Ajax Pagination"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:155
+msgid "Enable ajax pagination."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:161
+msgid "Date Format"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:162
+msgid "Please select a date format for datepicker."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:173
+msgid "Cookie notification"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:174
+msgid ""
+"Under EU privacy regulations, websites must make it clear to visitors what "
+"information about them is being stored. This specifically includes cookies. "
+"Turn on this option and user will see info box at the bottom of the page "
+"that your web-site is using cookies."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:180
+msgid "Cookie Notification Text"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:187
+msgid "Define Custom Styles"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:193
+msgid "Body Background Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:199
+msgid "Body Font"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:211
+msgid "\"panagea\" is Awesome!!!"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:219
+msgid "Heading Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:225
+msgid "Header Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:230
+#: inc/lib/theme_options/panagea.config.php:238
+msgid "Header Style"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:239
+msgid "Select header style"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:255
+msgid "Sticky Header"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:256
+msgid "You can enable/disable Sticky header here."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:265
+msgid "Default Header Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:266
+msgid "Set a default image file for your header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:267
+#: inc/lib/theme_options/panagea.config.php:277
+msgid ""
+"You can override this setting by using Header Image Settings metabox in post "
+"edit panel."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:275
+msgid "Default Header Image Height"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:276
+msgid "Set default height of header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:284
+msgid "Header Breadcrumb"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:285
+msgid "You can enable/disable breadcrumb here."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:287
+#: inc/lib/theme_options/panagea.config.php:442
+#: inc/lib/theme_options/panagea.config.php:451
+#: inc/lib/theme_options/panagea.config.php:460
+#: inc/lib/theme_options/panagea.config.php:469
+msgid "Show"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:288
+#: inc/lib/theme_options/panagea.config.php:443
+#: inc/lib/theme_options/panagea.config.php:452
+#: inc/lib/theme_options/panagea.config.php:461
+#: inc/lib/theme_options/panagea.config.php:470
+msgid "Hide"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:293
+msgid "Header Background Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:294
+msgid "Select a Header Background Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:295
+msgid "This field will take effect in plain header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:302
+msgid "Sticky Header Background Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:310
+msgid "Menu Font"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:323
+#: inc/lib/theme_options/panagea.config.php:352
+msgid "\"Panagea\" is Awesome!!!"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:330
+msgid "Menu Font Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:339
+msgid "Submenu Font"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:359
+msgid "Submenu Font Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:368
+msgid "Submenu Background Color"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:377
+msgid "Menu Font Color in Sticky Header"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:387
+msgid "Logo & Favicon"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:395
+msgid "Favicon"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:397
+msgid "Set a 16x16 ico image for your favicon"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:404
+msgid "Logo Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:406
+msgid "Set an image file for your logo"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:413
+msgid "Logo Image In Sticky Header"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:415
+msgid "Set an image file for your sticky logo"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:423
+msgid "Logo Size"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:424
+msgid "Set width and height of logo in header"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:425
+msgid "Leave blank to use default value that supported by each header style"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:432
+msgid "Top Bar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:439
+msgid "Login/Logout Link"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:440
+msgid "If you want to hide Login link, Disable this option"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:448
+msgid "Wishlist Link"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:449
+msgid "If you want to hide Wishlist link, Disable this option"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:457
+msgid "Cart Link"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:458
+msgid "If you want to hide Cart link, Disable this option"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:466
+msgid "Custom Link"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:467
+msgid "Custom HTML Allowed"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:475
+msgid ""
+"You add custom link into Top navigation bar. ( <b>Example : </b>&lt;a href="
+"\"#\"&gt;Today Sale!!!&lt;/a&gt; )"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:482
+msgid "Page/Post Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:487
+msgid "Single Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:495
+msgid "Default Single Page Layout"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:496
+msgid "Select Default Single Page Layout"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:517
+msgid "Page Header Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:519
+msgid "Set image file for your page header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:527
+msgid "Page Header Image Height"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:528
+msgid "Set height of page header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:536
+msgid "Single Post Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:544
+msgid "Default Single Post Layout"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:545
+#: inc/lib/theme_options/panagea.config.php:594
+msgid "Select Default Single Post Layout"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:566
+msgid "Post Header Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:568
+msgid "Set image file for your post header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:576
+msgid "Post Header Image Height"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:577
+msgid "Set height of post header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:585
+msgid "Blog Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:593
+msgid "Blog Page Layout"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:615
+msgid "Blog Page Header Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:617
+msgid "Set image file for your blog page header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:625
+msgid "Blog Page Header Image Height"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:626
+msgid "Set height of blog page header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:632
+msgid "Blog Page Header Content"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:633
+msgid "Set blog page header content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:646
+msgid "Blog Page Bottom Content"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:647
+msgid "Set blog page bottom content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:662
+msgid "Special Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:669
+msgid "Login/SignUp Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:670
+msgid "You can leave this field blank if you don't need Custom Login Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:671
+msgid ""
+"If you set wrong page you're unable to login. In that case you can login "
+"with /wp-login.php?no_redirect=1"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:685
+msgid "Login/SignUp Page Background Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:686
+msgid "If leave this field empty, default image will be used."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:692
+msgid "Wishlist Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:693
+msgid "Please create a blank page and set it."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:707
+msgid "Page to Redirect to on login"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:708
+msgid "Select a Page to Redirect to on login."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:721
+msgid "404 Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:722
+msgid "You can leave this field blank if you don't need Custom 404 Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:735
+msgid "Terms & Policy Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:799
+msgid "Currency Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:806
+msgid "Default Currency"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:807
+msgid "Select default currency"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:808
+msgid "All price fields in admin panel will be considered in this currency"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:816
+msgid ""
+"WooCommerce Currency will be used in payment. Woocommerce currency should be "
+"same as default currency in <a href=\"admin.php?page=wc-settings\">here</a>"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:821
+msgid "Available Currencies"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:822
+msgid ""
+"You can select currencies that the website supports. You can manage currency "
+"list <a href=\"admin.php?page=currencies\">here</a>."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:830
+msgid "Currency Symbol Position"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:831
+msgid "Select a Curency Symbol Position for Frontend"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:834
+msgid "Left ($99.99)"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:835
+msgid "Right (99.99$)"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:836
+msgid "Left with space ($ 99.99)"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:837
+msgid "Right with space (99.99 $)"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:844
+msgid "Decimal Precision"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:845
+msgid "Please choose desimal precision"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:858
+msgid "Thousand Separate"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:859
+msgid "This sets the thousand separator of displayed prices."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:865
+msgid "Decimal Separate"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:866
+msgid "This sets the decimal separator of displayed prices."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:873
+#: inc/woocommerce/woocommerce.php:372
+msgid "Hotel"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:879
+msgid "Hotel Main Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:887
+msgid "Enable/Disable hotel feature"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:898
+msgid "Hotel Permalink"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:899
+msgid ""
+"If you set 'villa' as Hotel permalink, it would make your Hotel links like "
+"http://yourwebsite.com/villa/abc/."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:906
+msgid "Hotel Review On/Off"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:914
+msgid "Hotel Marker Image in Google Map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:916
+msgid "Set image file for marker of hotels in google map."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:923
+msgid "Hotel List Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:932
+#: inc/lib/theme_options/panagea.config.php:1333
+#: inc/lib/theme_options/panagea.config.php:1708
+msgid "Header Image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:934
+msgid "Set image file for your hotel list page header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:942
+#: inc/lib/theme_options/panagea.config.php:1343
+#: inc/lib/theme_options/panagea.config.php:1718
+msgid "Header Image Height"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:943
+msgid "Set height of hotel list page header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:949
+#: inc/lib/theme_options/panagea.config.php:1350
+#: inc/lib/theme_options/panagea.config.php:1725
+msgid "Page Header Content"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:950
+msgid "Set hotel list page header content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:963
+#: inc/lib/theme_options/panagea.config.php:1364
+#: inc/lib/theme_options/panagea.config.php:1739
+msgid "Page Bottom Content"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:964
+msgid "Set hotel list page bottom content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:978
+msgid "Show hotels in map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:979
+#: inc/lib/theme_options/panagea.config.php:1380
+#: inc/lib/theme_options/panagea.config.php:1755
+msgid "Show \"view on map\" button"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:985
+#: inc/lib/theme_options/panagea.config.php:1386
+#: inc/lib/theme_options/panagea.config.php:1761
+msgid "Default View"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:986
+msgid "Set default view in Hotel List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:989
+#: inc/lib/theme_options/panagea.config.php:1390
+#: inc/lib/theme_options/panagea.config.php:1765
+msgid "List"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:990
+#: inc/lib/theme_options/panagea.config.php:1391
+#: inc/lib/theme_options/panagea.config.php:1766
+msgid "Grid"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:996
+msgid "Hotel List Filter Nav"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:997
+msgid "Show filter nav in Hotel List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1002
+#: inc/lib/theme_options/panagea.config.php:1403
+#: inc/lib/theme_options/panagea.config.php:1778
+msgid "Enable Search"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1003
+msgid "Enable search in Hotel List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1010
+#: inc/lib/theme_options/panagea.config.php:1411
+#: inc/lib/theme_options/panagea.config.php:1786
+msgid "Search Form Position"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1011
+#: inc/lib/theme_options/panagea.config.php:1412
+#: inc/lib/theme_options/panagea.config.php:1787
+msgid "Set where search form will be shown"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1015
+#: inc/lib/theme_options/panagea.config.php:1416
+#: inc/lib/theme_options/panagea.config.php:1791
+msgid "Top"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1021
+#: inc/lib/theme_options/panagea.config.php:1422
+#: inc/lib/theme_options/panagea.config.php:1797
+msgid "Enable sticky sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1028
+#: inc/lib/theme_options/panagea.config.php:1429
+#: inc/lib/theme_options/panagea.config.php:1804
+msgid "Enable advanced search form in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1035
+msgid "Show Hotel Type filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1043
+msgid "Hotel type filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1046
+#: inc/lib/theme_options/panagea.config.php:1071
+#: inc/lib/theme_options/panagea.config.php:1096
+#: inc/lib/theme_options/panagea.config.php:1121
+#: inc/lib/theme_options/panagea.config.php:1447
+#: inc/lib/theme_options/panagea.config.php:1472
+#: inc/lib/theme_options/panagea.config.php:1497
+#: inc/lib/theme_options/panagea.config.php:1822
+#: inc/lib/theme_options/panagea.config.php:1847
+#: inc/lib/theme_options/panagea.config.php:1872
+msgid "Checkbox"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1047
+#: inc/lib/theme_options/panagea.config.php:1072
+#: inc/lib/theme_options/panagea.config.php:1097
+#: inc/lib/theme_options/panagea.config.php:1122
+#: inc/lib/theme_options/panagea.config.php:1448
+#: inc/lib/theme_options/panagea.config.php:1473
+#: inc/lib/theme_options/panagea.config.php:1498
+#: inc/lib/theme_options/panagea.config.php:1823
+#: inc/lib/theme_options/panagea.config.php:1848
+#: inc/lib/theme_options/panagea.config.php:1873
+msgid "On/Off Button"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1053
+msgid "Show Hotel Counts in Hotel Type filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1060
+#: inc/lib/theme_options/panagea.config.php:1461
+#: inc/lib/theme_options/panagea.config.php:1836
+msgid "Show district filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1068
+#: inc/lib/theme_options/panagea.config.php:1469
+#: inc/lib/theme_options/panagea.config.php:1844
+msgid "District filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1078
+msgid "Show Hotel Counts in District filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1085
+msgid "Show Rating filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1093
+#: inc/lib/theme_options/panagea.config.php:1494
+#: inc/lib/theme_options/panagea.config.php:1869
+msgid "Rating filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1103
+msgid "Show Hotel Counts in Rating filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1110
+msgid "Show Star filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1118
+msgid "Star filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1128
+msgid "Show Hotel Counts in Star filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1136
+msgid "Hotels per page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1137
+msgid "Select a number of hotels to show on Hotel List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1143
+#: inc/lib/theme_options/panagea.config.php:1519
+#: inc/lib/theme_options/panagea.config.php:1894
+msgid "Map zoom value"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1144
+#: inc/lib/theme_options/panagea.config.php:1520
+#: inc/lib/theme_options/panagea.config.php:1895
+msgid "Select a zoom value for Map in List page."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1151
+msgid "Hotel Email Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1159
+#: inc/lib/theme_options/panagea.config.php:1535
+#: inc/lib/theme_options/panagea.config.php:1910
+msgid "Customer Email Setting"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1163
+msgid "Customer Notification"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1164
+msgid "enable individual booked email notification to Customer."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1170
+#: inc/lib/theme_options/panagea.config.php:1546
+#: inc/lib/theme_options/panagea.config.php:1921
+msgid "Booking Confirmation Email Subject"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1171
+msgid "Hotel booking confirmation email subject."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1178
+#: inc/lib/theme_options/panagea.config.php:1554
+#: inc/lib/theme_options/panagea.config.php:1929
+msgid "Booking Confirmation Email Description"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1179
+msgid "Hotel booking confirmation email description."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1193
+#: inc/lib/theme_options/panagea.config.php:1569
+#: inc/lib/theme_options/panagea.config.php:1944
+msgid "Admin Notification Setting"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1197
+#: inc/lib/theme_options/panagea.config.php:1573
+#: inc/lib/theme_options/panagea.config.php:1948
+msgid "Administrator Notification"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1198
+#: inc/lib/theme_options/panagea.config.php:1574
+#: inc/lib/theme_options/panagea.config.php:1949
+msgid "enable individual booked email notification to site administrator."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1204
+#: inc/lib/theme_options/panagea.config.php:1580
+#: inc/lib/theme_options/panagea.config.php:1955
+msgid "Administrator Booking Notification Email Subject"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1205
+msgid "Administrator Notification Email Subject for Hotel Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1212
+#: inc/lib/theme_options/panagea.config.php:1588
+#: inc/lib/theme_options/panagea.config.php:1963
+msgid "Administrator Booking Notification Email Description"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1213
+msgid "Administrator Notification Email Description for Hotel Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1227
+#: inc/lib/theme_options/panagea.config.php:1603
+#: inc/lib/theme_options/panagea.config.php:1978
+msgid "Business Owner Notification Setting"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1231
+#: inc/lib/theme_options/panagea.config.php:1607
+#: inc/lib/theme_options/panagea.config.php:1982
+msgid "Business Owner Notification"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1232
+#: inc/lib/theme_options/panagea.config.php:1608
+msgid "Enable individual booked email notification to Business Owner."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1238
+#: inc/lib/theme_options/panagea.config.php:1614
+#: inc/lib/theme_options/panagea.config.php:1989
+msgid "Business Owner Booking Notification Email Subject"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1239
+msgid "Business Owner Notification Email Subject for Hotel Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1246
+#: inc/lib/theme_options/panagea.config.php:1622
+#: inc/lib/theme_options/panagea.config.php:1997
+msgid "Business Owner Booking Notification Email Description"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1247
+msgid "Business Owner Notification Email Description for Hotel Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1265
+msgid "Hotel Add-On Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1274
+#: inc/woocommerce/woocommerce.php:373
+msgid "Tour"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1280
+msgid "Tour Main Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1288
+msgid "Enable/Disable tour feature"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1299
+msgid "Tour Permalink"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1300
+msgid ""
+"If you set 'event' as Tour permalink, it would make your Tour links like "
+"http://yourwebsite.com/event/abc/."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1307
+msgid "Tour Review On/Off"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1315
+msgid "Tour Marker Image in Google Map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1317
+msgid "Set image file for marker of tours in google map."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1324
+msgid "Tour List Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1335
+msgid "Set image file for your tour list page header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1344
+msgid "Set height of tour list page header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1351
+msgid "Set tour list page header content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1365
+msgid "Set tour list page bottom content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1379
+msgid "Show tours in map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1387
+msgid "Set default view in Tour List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1397
+msgid "Tour List Filter Nav"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1398
+msgid "Show filter nav in Tour List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1404
+msgid "Enable search in Tour List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1436
+msgid "Show Tour Type filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1444
+msgid "Tour Type filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1454
+msgid "Show Tour Counts in Tour Type filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1479
+msgid "Show Tour Counts in District filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1486
+#: inc/lib/theme_options/panagea.config.php:1861
+msgid "Show rating filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1504
+msgid "Show Tour Counts in Rating filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1512
+msgid "Tours per page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1513
+msgid "Select a number of tours to show on Tour List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1527
+msgid "Tour Email Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1539
+#: inc/lib/theme_options/panagea.config.php:1914
+msgid "Customer Booking Confirmation Notification"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1540
+#: inc/lib/theme_options/panagea.config.php:1915
+msgid "Enable booking confirmation email to customer."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1547
+msgid "Tour booking confirmation email subject."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1555
+msgid "Tour booking confirmation email description."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1581
+msgid "Administrator Notification Email Subject for Tour Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1589
+msgid "Administrator Notification Email Description for Tour Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1615
+msgid "Business Owner Notification Email Subject for Tour Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1623
+msgid "Business Owner Notification Email Description for Tour Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1641
+msgid "Tour Add-On Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1649
+#: inc/woocommerce/woocommerce.php:374
+msgid "Restaurant"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1655
+msgid "Restaurant Main Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1663
+msgid "Enable/Disable restaurant feature"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1674
+msgid "Restaurant Permalink"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1675
+msgid ""
+"If you set 'bar' as restaurant permalink, it would make your restaurant "
+"links like http://yourwebsite.com/bar/abc/."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1682
+msgid "Restaurant Review On/Off"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1690
+msgid "Restaurant Marker Image in Google Map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1692
+msgid "Set image file for marker of restaurants in google map."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1699
+msgid "Restaurant List Page Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1710
+msgid "Set image file for your restaurant list page header."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1719
+msgid "Set height of restaurant list page header image"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1726
+msgid "Set restaurant list page header content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1740
+msgid "Set restaurant list page bottom content."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1754
+msgid "Show restaurants in map"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1762
+msgid "Set default view in restaurant List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1772
+msgid "Restaurant List Filter Nav"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1773
+msgid "Show filter nav in restaurant List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1779
+msgid "Enable search in restaurant List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1811
+msgid "Show Restaurant Type filter in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1819
+msgid "Restaurant Type filter style in sidebar"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1829
+msgid "Show Restaurant Counts in restaurant Type filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1854
+msgid "Show Restaurant Counts in District filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1879
+msgid "Show Restaurant Counts in Rating filter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1887
+msgid "Restaurants per page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1888
+msgid "Select a number of restaurants to show on restaurant List Page"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1902
+msgid "Restaurant Email Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1922
+msgid "restaurant booking confirmation email subject."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1930
+msgid "restaurant booking confirmation email description."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1956
+msgid "Administrator Notification Email Subject for restaurant Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1964
+msgid "Administrator Notification Email Description for restaurant Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1983
+msgid "enable individual booked email notification to Business Owner."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1990
+msgid "Business Owner Notification Email Subject for restaurant Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:1998
+msgid "Business Owner Notification Email Description for restaurant Booking."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2016
+msgid "Restaurant Add-On Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2028
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2035
+#: inc/lib/theme_options/panagea.config.php:2040
+msgid "Woocommerce Integration"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2044
+msgid ""
+"If enable this option, you can use all WooCommerce features including "
+"Payment Gateways, Cart and Checkout system"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2053
+msgid "Social Settings"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2057
+msgid "Social Links"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2059
+msgid ""
+"Please use social_buttons shortcode or social buttons widget to show social "
+"follow links."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2063
+#: inc/lib/theme_options/panagea.config.php:2120
+msgid "Facebook"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2064
+msgid ""
+"Insert your custom link to show the Facebook icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2069
+#: inc/lib/theme_options/panagea.config.php:2126
+msgid "Twitter"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2070
+msgid ""
+"Insert your custom link to show the Twitter icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2075
+#: inc/lib/theme_options/panagea.config.php:2132
+msgid "Google+"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2076
+msgid ""
+"Insert your custom link to show the Google+ icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2081
+msgid "Instagram"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2082
+msgid ""
+"Insert your custom link to show the Instagram icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2087
+#: inc/lib/theme_options/panagea.config.php:2138
+msgid "Pinterest"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2088
+msgid ""
+"Insert your custom link to show the Pinterest icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2093
+msgid "Vimeo"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2094
+msgid ""
+"Insert your custom link to show the Vimeo icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2099
+msgid "YouTube"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2100
+msgid ""
+"Insert your custom link to show the YouTube icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2105
+#: inc/lib/theme_options/panagea.config.php:2144
+msgid "LinkedIn"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2106
+msgid ""
+"Insert your custom link to show the LinkedIn icon. Leave blank to hide icon."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2114
+msgid "Social Share"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2116
+msgid ""
+"Please use social_buttons shortcode or social buttons widget to show social "
+"share links."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2153
+msgid "Custom JS & CSS"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2160
+msgid "Custom CSS Code"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2161
+msgid "Paste your CSS code here."
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2169
+msgid "Custom Javascript Code"
+msgstr ""
+
+#: inc/lib/theme_options/panagea.config.php:2170
+msgid "Paste your Javascript code here."
+msgstr ""
+
+#: inc/lib/widgets/contact-widget.php:15
+msgid "Show contact information"
+msgstr ""
+
+#: inc/lib/widgets/contact-widget.php:17
+msgid "Panagea: Contacts"
+msgstr ""
+
+#: inc/lib/widgets/currency-language-switcher-widget.php:15
+msgid "Show currency & language switcher"
+msgstr ""
+
+#: inc/lib/widgets/currency-language-switcher-widget.php:17
+msgid "Panagea: Currency & Language Switcher"
+msgstr ""
+
+#: inc/lib/widgets/currency-language-switcher-widget.php:108
+msgid "Image Url"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:15
+msgid "Show recent posts"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:17
+msgid "Panagea: Recent Posts"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:74
+#, php-format
+msgid "Permalink to %s"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:101
+msgid "Recent Posts"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:122
+msgid "Order"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:125
+msgid "Descending"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:126
+msgid "Ascending"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:132
+msgid "Orderby"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:135
+msgid "ID"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:136
+msgid "Author"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:138 woocommerce/cart/cart.php:23
+#: woocommerce/cart/cart.php:106 woocommerce/order/order-details-item.php:58
+msgid "Date"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:139
+msgid "Modified"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:140
+msgid "Random"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:141
+msgid "Comment Count"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:142
+msgid "Menu Order"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:148
+msgid "Number of posts to show"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:155
+msgid "Offset"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:158
+msgid "The number of posts to skip"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:164
+msgid "Display Thumbnail"
+msgstr ""
+
+#: inc/lib/widgets/recent-posts-widget.php:171
+msgid "Display Date"
+msgstr ""
+
+#: inc/lib/widgets/social-widget.php:15
+msgid "Show social buttons"
+msgstr ""
+
+#: inc/lib/widgets/social-widget.php:17
+msgid "Panagea: Social Buttons"
+msgstr ""
+
+#: inc/lib/widgets/social-widget.php:51
+msgid "Share"
+msgstr ""
+
+#: inc/lib/widgets/social-widget.php:52
+msgid "Follow"
+msgstr ""
+
+#: inc/lib/widgets/social-widget.php:56
+msgid "Custom Class Name"
+msgstr ""
+
+#: inc/woocommerce/woocommerce.php:62
+msgid "restaurants"
+msgstr ""
+
+#: inc/woocommerce/woocommerce.php:84
+msgid "Custom Category for WooCommerce integration"
+msgstr ""
+
+#: templates/loop-blog.php:16 templates/hotel/loop-grid.php:68
+#: templates/hotel/loop-list.php:65 templates/restaurant/loop-grid.php:67
+#: templates/restaurant/loop-list.php:65 templates/tour/loop-grid.php:64
+#: templates/tour/loop-list.php:61
+msgid "Read more"
+msgstr ""
+
+#: templates/loop-blog.php:30
+msgid "Continue Reading"
+msgstr ""
+
+#: templates/template-login.php:39 templates/template-login.php:47
+#: templates/template-login.php:55 templates/template-login.php:63
+#: templates/template-login.php:71 templates/template-login.php:79
+msgid "Error: "
+msgstr ""
+
+#: templates/template-login.php:39
+msgid "Please enter a username"
+msgstr ""
+
+#: templates/template-login.php:47
+msgid "The username isn't correct"
+msgstr ""
+
+#: templates/template-login.php:55
+msgid "This username is already registered. Please choose another one."
+msgstr ""
+
+#: templates/template-login.php:63
+msgid "Please enter an email address"
+msgstr ""
+
+#: templates/template-login.php:71
+msgid "The email address isn't correct"
+msgstr ""
+
+#: templates/template-login.php:79
+msgid "This email is already registered, please choose another one."
+msgstr ""
+
+#: templates/template-login.php:90
+msgid "Registration confirmation will be e-mailed to you."
+msgstr ""
+
+#: templates/template-login.php:111
+msgid "Register Now!"
+msgstr ""
+
+#: templates/template-login.php:113
+msgid "Already have an acccount?"
+msgstr ""
+
+#: templates/template-login.php:125
+msgid ""
+"Please enter your username or email address. You will receive a link to "
+"create a new password via email."
+msgstr ""
+
+#: templates/template-login.php:129 templates/template-login.php:130
+msgid "Username or E-mail"
+msgstr ""
+
+#: templates/template-login.php:133
+msgid "Get New Password"
+msgstr ""
+
+#: templates/template-login.php:142
+msgid "Sign Up"
+msgstr ""
+
+#: templates/template-login.php:156
+msgid "Invalid username or password"
+msgstr ""
+
+#: templates/template-login.php:161
+msgid "Check your e-mail for the confirmation link."
+msgstr ""
+
+#: templates/template-login.php:189
+msgid "Login to Panagea"
+msgstr ""
+
+#: templates/template-login.php:195
+msgid "New to Panagea?"
+msgstr ""
+
+#: templates/wishlist.php:78
+msgid "Your wishlist is empty."
+msgstr ""
+
+#: templates/wishlist.php:80
+msgid "You need to login to check your wishlist"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:19
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:19
+#: templates/tour/tour-list-with-no-sidebar.php:19
+msgid "What are you looking for..."
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:27
+#: templates/hotel/hotel-list-with-sidebar.php:79
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:27
+#: templates/restaurant/restaurant-list-with-sidebar.php:69
+#: templates/tour/tour-list-with-no-sidebar.php:27
+#: templates/tour/tour-list-with-sidebar.php:69
+msgid "All Districts"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:44
+#: templates/hotel/hotel-list-with-sidebar.php:97
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:44
+#: templates/restaurant/restaurant-list-with-sidebar.php:87
+#: templates/tour/tour-list-with-no-sidebar.php:44
+#: templates/tour/tour-list-with-sidebar.php:87
+msgid "All Categories"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:74
+#: templates/hotel/hotel-list-with-sidebar.php:433
+msgid "No available hotels"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:111
+#: templates/hotel/hotel-list-with-sidebar.php:466
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:111
+#: templates/restaurant/restaurant-list-with-sidebar.php:353
+#: templates/tour/tour-list-with-no-sidebar.php:111
+#: templates/tour/tour-list-with-sidebar.php:353
+msgid "Load more"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-no-sidebar.php:126
+#: templates/hotel/hotel-list-with-sidebar.php:481
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:126
+#: templates/restaurant/restaurant-list-with-sidebar.php:368
+#: templates/tour/tour-list-with-no-sidebar.php:126
+#: templates/tour/tour-list-with-sidebar.php:368
+msgid "Previous"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:71
+#: templates/restaurant/restaurant-list-with-sidebar.php:61
+#: templates/tour/tour-list-with-sidebar.php:61
+msgid "Terms..."
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:119
+msgid "Filters"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:137
+msgid "Hotel Type"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:204
+#: templates/restaurant/restaurant-list-with-sidebar.php:192
+#: templates/tour/tour-list-with-sidebar.php:192
+msgid "District"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:269
+msgid "Star Category"
+msgstr ""
+
+#: templates/hotel/hotel-list-with-sidebar.php:370
+#: templates/restaurant/restaurant-list-with-sidebar.php:257
+#: templates/review/review-form.php:27
+#: templates/tour/tour-list-with-sidebar.php:257
+msgid "Rating"
+msgstr ""
+
+#: templates/hotel/loop-grid.php:83 templates/hotel/loop-list.php:85
+#: templates/restaurant/loop-grid.php:75 templates/restaurant/loop-list.php:78
+#: templates/tour/loop-grid.php:72 templates/tour/loop-list.php:74
+msgid "From"
+msgstr ""
+
+#: templates/hotel/loop-grid.php:83 templates/hotel/loop-list.php:85
+#: templates/restaurant/loop-grid.php:75 templates/restaurant/loop-list.php:78
+#: templates/tour/loop-grid.php:72 templates/tour/loop-list.php:74
+msgid "/per person"
+msgstr ""
+
+#: templates/hotel/loop-grid.php:86 templates/hotel/loop-list.php:88
+#: templates/restaurant/loop-grid.php:78 templates/restaurant/loop-list.php:81
+msgid "views"
+msgstr ""
+
+#: templates/restaurant/restaurant-list-with-no-sidebar.php:74
+#: templates/restaurant/restaurant-list-with-sidebar.php:320
+msgid "No available restaurants"
+msgstr ""
+
+#: templates/restaurant/restaurant-list-with-sidebar.php:126
+msgid "Restaurant Type"
+msgstr ""
+
+#: templates/review/review-form.php:9
+msgid "Leave a Review"
+msgstr ""
+
+#: templates/review/review-form.php:19
+msgid "Name *"
+msgstr ""
+
+#: templates/review/review-form.php:23
+msgid "Email *"
+msgstr ""
+
+#: templates/review/review-form.php:44
+msgid "Your Review"
+msgstr ""
+
+#: templates/review/review-form.php:48
+msgid "Submit"
+msgstr ""
+
+#: templates/review/review-list.php:27
+msgid "Based on"
+msgstr ""
+
+#: templates/review/review-list.php:27
+msgid "reviews"
+msgstr ""
+
+#: templates/review/review-list.php:37 templates/review/review-list.php:46
+#: templates/review/review-list.php:55 templates/review/review-list.php:64
+#: templates/review/review-list.php:73
+msgid "stars"
+msgstr ""
+
+#: templates/tour/tour-list-with-no-sidebar.php:74
+#: templates/tour/tour-list-with-sidebar.php:320
+msgid "No available tours"
+msgstr ""
+
+#: templates/tour/tour-list-with-sidebar.php:126
+msgid "Tour Type"
+msgstr ""
+
+#: woocommerce/cart/cart.php:22 woocommerce/cart/cart.php:73
+msgid "Item"
+msgstr ""
+
+#: woocommerce/cart/cart.php:24 woocommerce/cart/cart.php:120
+#: woocommerce/order/order-details-item.php:72
+msgid "Persons"
+msgstr ""
+
+#: woocommerce/cart/cart.php:25 woocommerce/cart/cart.php:129
+#: woocommerce/order/order-details-item.php:81
+msgid "Other information"
+msgstr ""
+
+#: woocommerce/cart/cart.php:26
+msgid "Quantity"
+msgstr ""
+
+#: woocommerce/cart/cart.php:27 woocommerce/cart/cart.php:139
+#: woocommerce/order/order-details-item.php:91
+msgid "Price"
+msgstr ""
+
+#: woocommerce/cart/cart.php:28 woocommerce/cart/cart.php:143
+#: woocommerce/order/order-details-item.php:95
+msgid "Deposit Price"
+msgstr ""
+
+#: woocommerce/cart/cart.php:29 woocommerce/cart/cart.php:165
+msgid "Actions"
+msgstr ""
+
+#: woocommerce/cart/cart.php:100
+msgid "Available on backorder"
+msgstr ""
+
+#: woocommerce/cart/cart.php:122 woocommerce/order/order-details-item.php:74
+msgid "Adults: "
+msgstr ""
+
+#: woocommerce/cart/cart.php:124 woocommerce/order/order-details-item.php:76
+msgid "Kids: "
+msgstr ""
+
+#: woocommerce/cart/cart.php:171
+msgid "Remove this item"
+msgstr ""
+
+#: woocommerce/cart/cart.php:194 woocommerce/checkout/form-coupon.php:27
+msgid "Coupon code"
+msgstr ""
+
+#: woocommerce/cart/cart.php:197 woocommerce/checkout/form-coupon.php:31
+msgid "Apply coupon"
+msgstr ""
+
+#: woocommerce/cart/cart.php:203
+msgid "Update cart"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:29
+msgid "Billing &amp; Shipping"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:33
+msgid "Billing details"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:63
+msgid "Create an account?"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:19
+msgid "You must be logged in to checkout."
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:47
+msgid "Your order"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:19
+msgid "Have a coupon?"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:19
+msgid "Click here to enter your code"
+msgstr ""
+
+#: woocommerce/checkout/form-coupon.php:24
+msgid "If you have a coupon code, please apply it below."
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:18
+msgid "Returning customer?"
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:18
+msgid "Click here to login"
+msgstr ""
+
+#: woocommerce/checkout/form-login.php:24
+msgid ""
+"If you have shopped with us before, please enter your details below. If you "
+"are a new customer, please proceed to the Billing &amp; Shipping section."
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:29
+msgid "Ship to a different address?"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:63
+msgid "Additional information"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:22
+msgid ""
+"Unfortunately your order cannot be processed as the originating bank/"
+"merchant has declined your transaction. Please attempt your purchase again."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:25
+msgid "Pay"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:27
+msgid "My account"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:33 woocommerce/checkout/thankyou.php:70
+msgid "Thank you. Your order has been received."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:38
+msgid "Date:"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:44
+msgid "Email:"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:50
+msgid "Total:"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:56
+msgid "Payment method:"
+msgstr ""
+
+#: woocommerce/global/form-login.php:35
+msgid "Username or email"
+msgstr ""
+
+#: woocommerce/global/form-login.php:57
+msgid "Lost your password?"
+msgstr ""
+
+#: woocommerce/order/order-details.php:31
+msgid "Order details"
+msgstr ""
+
+#: woocommerce/order/order-details.php:37
+msgid "Product"
+msgstr ""
+
+#: woocommerce/order/order-details.php:38
+msgid "Total"
+msgstr ""
+
+#: woocommerce/order/order-details.php:76
+msgid "Note:"
+msgstr ""

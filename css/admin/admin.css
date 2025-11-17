@@ -1,0 +1,436 @@
+@font-face {
+	font-family: 'ElegantIcons';
+	src:url('../icon_fonts/font/ElegantIcons.eot');
+	src:url('../icon_fonts/font/ElegantIcons.eot?#iefix') format('embedded-opentype'),
+		url('../icon_fonts/font/ElegantIcons.woff') format('woff'),
+		url('../icon_fonts/font/ElegantIcons.ttf') format('truetype'),
+		url('../icon_fonts/font/ElegantIcons.svg#ElegantIcons') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+.wp-list-table .column-id{
+	width: 5%;
+}
+.wp-list-table .column-rooms,
+.wp-list-table .column-price_per_day,
+.wp-list-table .column-price_per_day_child
+{
+	width: 7%;
+}
+.panagea_admin_table {
+	margin: 20px 0;
+}
+.panagea_admin_table th {
+	text-align: left;
+}
+.panagea_admin_table td {
+	padding-left: 20px;
+}
+.panagea_admin_table td > span:not(.select2-container) {
+	padding-left: 20px;
+}
+.panagea_admin_table td > input, .panagea_admin_table td > textarea {
+	width: 250px;
+}
+.panagea_admin_table tr.child_ages td input {
+	width:45px;
+}
+.panagea_admin_table tr.child_cost, .panagea_admin_table tr.end_date, .panagea_admin_table tr.child_price {
+	display: none;
+}
+.panagea_order_manage_table th {
+	width: 120px;
+}
+.one-half {
+	width: 48%;
+	float: left;
+}
+.child_cost .clone-field input[type="number"] {
+	width: 50px;
+}
+.child_cost .clone-field td:first-child {
+	padding-left: 0;
+}
+.add-clone {
+	float: right;
+}
+.button.remove-clone {
+	margin-left: 20px;
+}
+
+#the-list .author-detail {
+	float: left;
+}
+#the-list .gravatar {
+	float: left;
+	margin-right: 10px;
+}
+table.reviews th#author_info, table.reviews th#hotel_name {
+	width: 20%;
+}
+.five-stars-container {
+	display: inline-block;
+	position: relative;
+	font-family: 'ElegantIcons';
+	font-size: 14px;
+	text-align: left;
+	white-space: nowrap;
+	line-height: 1.2em;
+	color: #dbdbdb;
+	letter-spacing: 2px;
+	width: 79.3px;
+}
+.five-stars-container:before {
+	display: block;
+	position: absolute;
+	top: 0;
+	left: 1px;
+	content: "\e033\e033\e033\e033\e033";
+	z-index: 0;
+}
+.five-stars-container .five-stars, .five-stars-container.editable-rating .ui-slider-range {
+	display: block;
+	overflow: hidden;
+	position: relative;
+	background: #fff;
+	padding-left: 1px;
+}
+.five-stars-container .five-stars:before, .five-stars-container.editable-rating .ui-slider-range:before {
+	content: "\e033\e033\e033\e033\e033";
+	color: #fdb714;
+}
+.schedule_type_wrapper.hide {
+	display: none;
+}
+.row:after {
+	content: "";
+	clear: both;
+	display: block;
+}
+.row.postbox {
+	padding:12px;
+}
+
+
+/*----------------------------------------- Panagea Welcome Page ---------------------------------------------*/
+.panagea-wrap.about-wrap .nav-tab-wrapper {
+	padding-top: 20px;
+	margin-bottom: 30px;
+}
+
+.panagea-wrap.about-wrap table {
+	margin-bottom: 15px;
+}
+
+.panagea-wrap.about-wrap table th {
+	font-weight: bold;
+}
+
+.panagea-wrap.about-wrap tbody tr td:first-child {
+	width: 35%;
+}
+
+.panagea-wrap.about-wrap mark {
+	background: transparent;
+}
+
+.panagea-wrap.about-wrap .error {
+	color: #ff0000;
+}
+
+.panagea-wrap.about-wrap .header-section {
+	margin: 40px 0;
+}
+
+.panagea-wrap.about-wrap .header-section h2 {
+	font-size: 28px;
+	font-weight: normal;
+	float: left;
+	margin: 0 40px 0 0;
+}
+
+.panagea-wrap.about-wrap .header-section .demo-tab-switch {
+	text-decoration: none;
+	font-size: 13px;
+	padding: 8px 15px;
+	float: left;
+	margin: 1px 20px 0 0;
+	border: solid 1px transparent;
+	box-shadow: none;
+}
+
+.panagea-wrap.about-wrap .header-section .demo-tab-switch.active  {
+	color: #666;
+	background: #fff;
+	border-color: #e4e4e4;
+	border-radius: 15px;
+}
+.panagea-wrap.about-wrap .header-section .demo-tab-switch.active.error {
+	color: #ff0000;
+}
+
+.panagea-install-plugins .theme-browser {
+	margin: 0 -15px;
+}
+
+.panagea-install-plugins .theme-browser.rendered .theme:hover .theme-screenshot img {
+	opacity: 1;
+}
+
+.panagea-install-plugins .theme-browser .theme {
+	padding: 0 10px;
+	margin: 0 0 20px 0;
+	width: 25%;
+	cursor: default;
+	border: none;
+}
+
+.panagea-install-plugins .theme-browser .theme:nth-child(4n+1) {
+	clear: both;
+}
+
+.panagea-install-plugins .plugin-info {
+	padding: 5px 0;
+	font-size: 13px;
+	font-weight: bold;
+	position: absolute;
+	text-align: center;
+	bottom: 0px;
+	width: 100%;
+	background: #fff;
+}
+
+.panagea-install-plugins .theme-browser .theme-actions {
+	top: auto !important;
+	bottom: 0;
+	transform: none !important;
+}
+
+.panagea-install-plugins .theme-browser .theme-wrapper {
+	position: relative;
+	border: 1px solid #ccc;
+}
+
+.panagea-install-plugins .plugin-required, .panagea-install-plugins .plugin-update {
+	font-size: 14px;
+	background: #81b536;
+	color: #fff;
+	font-weight: 500;
+	padding: 7px 15px;
+	position: absolute;
+	top: 0;
+	left: 0;
+	border-radius: 5px;
+}
+
+.panagea-wrap.about-wrap .import-success {
+	background: #fff;
+	border-left: 4px solid #46b450;
+	box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+	margin: 10px 10px 20px 0;
+	padding: 1px 38px 1px 12px;
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.panagea-wrap.about-wrap .import-success p, .panagea-wrap.about-wrap .import-error p {
+	padding: 2px;
+	margin: 7px 0;
+}
+
+.panagea-wrap.about-wrap .import-error {
+	background: #fff;
+	border-left: 4px solid #dc3232;
+	box-shadow: 0 1px 1px 0 rgba(0,0,0,.1);
+	margin: 0 0 50px 0;
+	padding: 1px 0 1px 12px;
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.panagea-theme-demo {
+	float: left;
+	width: 100%;
+	border-top: 1px solid #ccc;
+	margin-top: 60px;
+	margin-bottom: 100px;
+}
+
+.panagea-theme-demo .demo-importer-loader {
+	background: rgba(255, 255, 255, .7);
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	text-align: center;
+	display: none;
+}
+
+.panagea-theme-demo #import-status {
+	margin-bottom: 20px;
+}
+
+.panagea-theme-demo .demo-tab .demo {
+	width: 48%;
+	float: left;
+	position: relative;
+	margin-bottom: 20px;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-screenshot {
+	position: relative;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-screenshot:hover .demo-info {
+	visibility: visible;
+	opacity: 1;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-info {
+	font-size: 18px;
+	color: #fff;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	padding: 60px 50px;
+	line-height: 30px;
+	box-sizing: border-box;
+	background: rgba(0,0,0,.5);
+	visibility: hidden;
+	opacity: 0;
+	transition: all .3s;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-actions {
+	position: absolute;
+	bottom: 35px;
+	right: 35px;
+	z-index: 9;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-actions a {
+	margin-left: 10px;
+}
+
+.panagea-theme-demo .demo-tab .demo .demo-disabled {
+    font-size: 18px;
+    color: #FFF;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding: 60px 50px;
+    line-height: 30px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.5);
+    transition: all .3s;
+    z-index: 999;
+}
+
+.panagea-theme-demo #panagea-install-options {
+	display: inline-block;
+	margin-bottom: 40px;
+}
+
+.panagea-theme-demo #panagea-install-options h3 {
+	margin-top: 0;
+}
+
+.panagea-theme-demo #panagea-install-options label {
+	display: block;
+	padding: 10px 0;
+}
+
+.panagea-theme-demo .import-progress-bar {
+	margin-top: 10px;
+	background: #cccccc;
+	width: 100%;
+	height: 20px;
+	border: 1px solid #cccccc;
+}
+
+.panagea-theme-demo .import-progress-bar div {
+	background: #08c;
+	height: 20px;
+}
+
+.demo-tab.status-holder mark.yes span {
+	color: #49b246;
+}
+.demo-tab.status-holder mark.error {
+	color: #db3431;
+	font-weight: bold;
+}
+
+
+/*------------ Responsive ( Media Query ) ---------- */
+@media (max-width: 1280px){
+	.one-half {
+		width: 100%;
+	}
+}
+
+.rwmb-clone-wrapper:after{ clear: both; content: ""; display: block; }
+.rwmb-clone-input { width: 75%; vertical-align: top; float: left; }
+.rwmb-clone{ border-bottom: 1px solid #eee; padding: 10px;}
+
+.import-progress-bar {
+	position: relative;
+	background-color: #cccccc;
+	width: 100%;
+	height: 35px;
+	margin-top: 10px;
+}
+
+.import-progress-bar div {
+	position: relative;
+	background-color: #478c3d;
+	height: 35px;
+	overflow: hidden;
+	transition: all .5s ease-in-out;
+}
+
+.import-progress-bar:after {
+	content: attr(data-progress) "%";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	font-size: 14px;
+	font-weight: 600;
+	color: #fff;
+	margin-top: -9px;
+	margin-left: -9px;
+}
+
+.import-progress-bar div:after {
+	content: '';
+	display: block;
+	position: absolute;
+	left: -25px;
+	width: 100px;
+	height: 35px;
+	max-width: 50%;
+	background-color: rgba(0, 133, 186, 0.3);
+	-webkit-animation: chestnut_importing 4s infinite;
+	 animation: chestnut_importing 4s infinite; 
+}
+
+@-webkit-keyframes chestnut_importing {
+	0% {
+		left: -100px;
+	}
+	100% {
+		left: 100%;
+	}
+}
+@keyframes chestnut_importing {
+	0% {
+		left: -100px;
+	}
+	100% {
+		left: 100%;
+	}
+}
